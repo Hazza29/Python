@@ -1,4 +1,4 @@
-n = 100
+n = int(input("Enter a positive integer: "))
 
 i = 0
 while i <= n:
