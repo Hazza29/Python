@@ -6,6 +6,8 @@ Module name: Mathematical and Statistical Methods
 
 I am providing answers to the coursework
 
+README.md
+
 c5012570-Q1.py
 
 c5012570-Q2.py
